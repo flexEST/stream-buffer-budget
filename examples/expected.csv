@@ -1,0 +1,7 @@
+scenario,cap_bytes,200,startup_chunks,1
+underflow,100,150,chunk,1
+summary,status,complete,start_ms,0,end_ms,450,stall_ms_observed,50,played_chunks,4,peak_bytes,200,rejected,0,evicted,0,duplicates,1
+scenario,cap_bytes,300,startup_chunks,2
+summary,status,complete,start_ms,150,end_ms,550,stall_ms_observed,0,played_chunks,4,peak_bytes,300,rejected,0,evicted,0,duplicates,1
+scenario,cap_bytes,100,startup_chunks,2
+summary,status,not_started,start_ms,-1,end_ms,210,stall_ms_observed,0,played_chunks,0,peak_bytes,100,rejected,4,evicted,0,duplicates,0
